@@ -1,4 +1,4 @@
-# Pi-hole Setup with Docker on Raspberry Pi Project
+# Pi-hole with Docker on Raspberry Pi Project
 
 This README contains a full write up of the steps and processes I took to set up and run [Pi-hole](https://pi-hole.net/) on a Raspberry Pi 3 using [Docker](https://www.docker.com/).  
 I created this as part of a personal project to gain hands on experience with containerization, self-hosting, and DNS level ad blocking.
