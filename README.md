@@ -160,7 +160,7 @@ This project was a great introduction to self-hosting, containerization, and wor
 - Use Docker Compose to run isolated applications.
 - Install and configure Pi-hole as a DNS-based ad blocker for my devices.
 - Access my Raspberry Pi remotely using Pi-Connect, improving convenience.
-- Network problem Solving.
+- Network problem solving.
 - Basic Linux architecture
 - Structure a technical write-up and document my process for others to follow.
 
